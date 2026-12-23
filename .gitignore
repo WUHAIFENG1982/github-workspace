@@ -1,0 +1,28 @@
+# ---- 项目仓库 ----
+# projects/ 下每个子目录都是独立的 Git 仓库（各自 clone / init），
+# 由各自仓库独立管理，父仓库不跟踪其内部文件。
+projects/*
+!projects/.gitkeep
+
+# ---- 通用忽略 ----
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+target/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
