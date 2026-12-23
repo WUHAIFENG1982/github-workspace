@@ -26,7 +26,10 @@ D:\GitHub仓库\
 | user.name | WUHAIFENG1982 |
 | user.email | 372534666+WUHAIFENG1982@users.noreply.github.com |
 | 默认分支 | main |
-| 凭据管理 | Git Credential Manager（首次推送时浏览器登录 GitHub） |
+| 认证方式 | SSH 密钥 `~/.ssh/id_ed25519_github`（已登记到 GitHub 账号） |
+| 传输通道 | `ssh.github.com:443`（本机网络下 HTTPS git 地址会被重置，必须走 443 SSH） |
+
+> 已设置 `url."git@github.com:".insteadOf "https://github.com/"`，因此从网页复制的 `https://github.com/...` 地址会被自动改写为 SSH，无需手工替换。
 
 ## 常用命令
 
